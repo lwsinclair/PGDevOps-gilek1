@@ -1,0 +1,26 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC TRANSPOSE data=sashelp.class
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/work/84fc0d66-a779-477b-96e2-0ad430c5d7c7/classt.avro.
+NOTE: PROC PRINT data=classT
+
+NOTE: PROC PRINT completed: 2 observations printed, 20 variables
+NOTE: PROC SORT data=sashelp.class
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote classS (19 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=classS
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/work/84fc0d66-a779-477b-96e2-0ad430c5d7c7/classtbysex.avro.
+NOTE: PROC PRINT data=classTbySex
+
+NOTE: PROC PRINT completed: 4 observations printed, 21 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cars_categories",
+  "source_file": "PG1.sas",
+  "source_blob_sha": "4a3cca32fc24a1af689609fc4519a492f7d454ac",
+  "source_commit": "878815250590f32f16e71613432e406b5512e306",
+  "tier": "real_data",
+  "notes": "DATA step categorizing sashelp.cars by MSRP price bands (Basic/Luxury/Extra_Luxury) plus PROC MEANS summary; PG1.sas exercises adapted to remove pg1.* libname references"
+}

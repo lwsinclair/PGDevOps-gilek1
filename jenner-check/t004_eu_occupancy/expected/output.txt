@@ -1,0 +1,27 @@
+                                             Noclegi turystyczne w Europie                                              
+
+  Obs         COUNTRY    HOTEL  SHORTSTAY    CAMP  REPORTDATE    TOTAL
+    1  Poland           45,000     12,000   3,500     JAN2017   60,500
+    2  Poland           48,000     11,000   2,000     FEB2017   61,000
+    3  Poland           90,000     25,000  18,000     JUL2017  133,000
+    4  Germany         120,000     30,000   5,000     JAN2017  155,000
+    5  Germany         200,000     55,000  35,000     JUL2017  290,000
+    6  France          150,000     40,000   8,000     JAN2017  198,000
+    7  France          280,000     75,000  50,000     JUL2017  405,000
+    8  Czech Republic   35,000      9,000   1,500     JAN2017   45,500
+    9  Czech Republic   70,000     18,000  12,000     JUL2017  100,000
+
+                                               Lacznie noclegow wg kraju                                                
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Total
+
+        Country                 N Obs            Sum           Mean
+        -----------------------------------------------------------
+        Czech Republic              2        145,500         72,750
+        France                      2        603,000        301,500
+        Germany                     2        445,000        222,500
+        Poland                      3        254,500         84,833
+        -----------------------------------------------------------
+

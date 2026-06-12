@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA Basic Luxury Extra_Luxury
+
+NOTE: Multi-output DATA step splits stream into: Basic Luxury Extra_Luxury
+
+NOTE: Read 12 rows from sashelp.cars.
+NOTE: Wrote Basic (12 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA suv_upto_30000
+
+
+NOTE: Read 12 rows from sashelp.cars.
+NOTE: Wrote suv_upto_30000 (0 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=suv_upto_30000
+
+NOTE: PROC PRINT data=Basic
+
+NOTE: PROC PRINT completed: 10 observations printed, 17 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

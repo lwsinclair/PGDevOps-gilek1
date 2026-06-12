@@ -1,0 +1,41 @@
+                                                      SUV do 30000                                                      
+
+No observations in dataset.
+
+                                            Samochody Basic (MSRP <= 40000)                                             
+
+  Obs  CAR_CATEGORY       MAKE           MODEL   TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH  COST_GROUP
+    1  Basic         Acura      MDX             SUV    Asia    All         36945    33337         3.5          6         265        17           23    4451        106     189           1
+    2  Basic         Acura      RSX Type S 2dr  Sedan  Asia    Front       23820    21761           2          4         200        24           31    2778        101     172           1
+    3  Basic         Acura      TSX 4dr         Sedan  Asia    Front       26990    24647         2.4          4         200        22           29    3230        105     183           1
+    4  Basic         Acura      TL 4dr          Sedan  Asia    Front       33195    30299         3.2          6         270        20           28    3575        108     186           1
+    5  Basic         BMW        325Ci 2dr       Sedan  Europe  Rear        30795    28245         2.5          6         184        20           29    3197        107     176           1
+    6  Basic         Chevrolet  Cavalier 4dr    Sedan  USA     Front       14610    13697         2.2          4         140        26           37    2676        104     180           1
+    7  Basic         Ford       Focus LX 4dr    Sedan  USA     Front       13005    11966           2          4         130        27           36    2612        103     168           1
+    8  Basic         Honda      Accord LX 4dr   Sedan  Asia    Front       20140    18361         2.4          4         160        26           34    3064        105     186           1
+    9  Basic         Honda      Civic DX 4dr    Sedan  Asia    Front       13760    12741         1.7          4         115        32           38    2432        103     174           1
+   10  Basic         Toyota     Camry LE 4dr    Sedan  Asia    Front       19560    17558         2.4          4         157        24           33    3086        107     189           1
+
+... 1 more observations (showing 10 of 11)
+
+                                           Statystyki MSRP - kategoria Basic                                            
+
+                                                  The MEANS Procedure
+
+ Variable                                   N              Mean           Minimum           Maximum
+ --------------------------------------------------------------------------------------------------
+ Manufacturer suggested retail price       11     22445.9090909     13005.0000000     36945.0000000
+ --------------------------------------------------------------------------------------------------
+
+                                            Statystyki MSRP wg typu pojazdu                                             
+
+                                                  The MEANS Procedure
+
+                                Analysis Variable : Manufacturer suggested retail price
+
+        Vehicle type          N Obs           Mean        Minimum        Maximum
+        ------------------------------------------------------------------------
+        SUV                       2  44570.0000000  36945.0000000  52195.0000000
+        Sedan                    10  20996.0000000  13005.0000000  33195.0000000
+        ------------------------------------------------------------------------
+

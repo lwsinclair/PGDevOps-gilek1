@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_data_step_loops",
+  "source_file": "PG2.sas",
+  "source_blob_sha": "d7594e3cafe7a8c87d741e06b46f8d55c9b92c6e",
+  "source_commit": "878815250590f32f16e71613432e406b5512e306",
+  "tier": "real_data",
+  "notes": "DO/WHILE/UNTIL loop exercises and string concatenation functions (CAT/CATX) from PG2.sas; fully self-contained, no external data dependencies"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_eu_occupancy",
+  "source_file": "PG1cw.sas",
+  "source_blob_sha": "8df01b0152ca78b5a7fbd8ab3ec92b9affefb497",
+  "source_commit": "878815250590f32f16e71613432e406b5512e306",
+  "tier": "real_data",
+  "notes": "European tourism occupancy data step from PG1cw.sas; pg1.eu_occ replaced with inline mock data (9 rows); exercises INPUT/SUBSTR date conversion + SUM aggregation"
+}

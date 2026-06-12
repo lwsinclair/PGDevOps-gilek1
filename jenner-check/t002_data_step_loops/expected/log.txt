@@ -1,0 +1,48 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA petlaDo
+
+
+NOTE: Wrote petlaDo (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA doWhile
+
+
+NOTE: Wrote doWhile (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA doUntil
+
+
+NOTE: Wrote doUntil (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA doList
+
+
+NOTE: Wrote doList (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=petlaDo
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: PROC PRINT data=doList
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: DATA test_strings
+
+
+NOTE: Wrote test_strings (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=test_strings
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables

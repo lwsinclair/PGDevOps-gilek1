@@ -1,0 +1,26 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.eu_occ
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.eu_occ (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA eu_occ_total
+
+
+NOTE: Read 9 rows from work.eu_occ.
+NOTE: Wrote eu_occ_total (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=eu_occ_total
+
+NOTE: PROC PRINT completed: 9 observations printed, 6 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

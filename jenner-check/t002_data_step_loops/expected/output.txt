@@ -1,0 +1,26 @@
+                                                   Petla DO (1 do 10)                                                   
+
+  Obs   I  LOS
+    1   1   36
+    2   2   51
+    3   3   34
+    4   4   14
+    5   5   97
+    6   6   23
+    7   7   14
+    8   8   15
+    9   9   64
+   10  10   75
+
+                                               Petla DO z lista miesiecy                                                
+
+  Obs  MIESIAC  LOS
+    1  Styczen   90
+    2  Luty      84
+    3  Marzec    11
+
+                                              Laczenie napisow (CAT/CATX)                                               
+
+  Obs       IMIE    IMIE2  NAZWISKO                  FULLNAME                 FULLNAME2                   FULLNAME3
+    1  Katarzyna  Barbara  Kowalska  KatarzynaBarbaraKowalska  KatarzynaBarbaraKowalska  Katarzyna Barbara Kowalska
+
